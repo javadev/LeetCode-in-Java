@@ -22,4 +22,9 @@ class SolutionTest {
     void minCost3() {
         assertThat(new Solution().minCost(new int[][] {{1, 9}, {3, 4}}, 0), equalTo(-1));
     }
+
+    @Test
+    void minCost4() {
+        assertThat(new Solution().minCost(new int[][] {{1}}, 0), equalTo(1));
+    }
 }
