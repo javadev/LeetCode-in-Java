@@ -7,7 +7,16 @@ import org.junit.jupiter.api.Test;
 
 class SolutionTest {
     @Test
-    void test() {
-        assertThat(new Solution().decode(""), equalTo(""));
+    void rearrangeArray() {
+        assertThat(
+                new Solution().rearrangeArray(new int[] {3, 1, 3, 2, 1, 3}),
+                equalTo(new int[] {1, 2, 3, 1, 3, 3}));
+    }
+
+    @Test
+    void rearrangeArray2() {
+        assertThat(
+                new Solution().rearrangeArray(new int[] {7, 7, 4, 4, 4}),
+                equalTo(new int[] {4, 7, 4, 7, 4}));
     }
 }

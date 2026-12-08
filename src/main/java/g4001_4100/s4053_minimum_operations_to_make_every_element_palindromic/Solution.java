@@ -55,7 +55,9 @@ public class Solution {
                 }
             }
             int best = Integer.MAX_VALUE;
-            if (lo < cnt) best = arr[lo] - x;
+            if (lo < cnt) {
+                best = arr[lo] - x;
+            }
             if (lo > 0) {
                 int d = x - arr[lo - 1];
                 if (d < best) {

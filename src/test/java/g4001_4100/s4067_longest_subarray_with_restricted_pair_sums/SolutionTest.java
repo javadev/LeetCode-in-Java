@@ -7,7 +7,12 @@ import org.junit.jupiter.api.Test;
 
 class SolutionTest {
     @Test
-    void test() {
-        assertThat(new Solution().decode(""), equalTo(""));
+    void maxSubarray() {
+        assertThat(new Solution().maxSubarray(new int[] {2, 3, 5, 3, 2, 1}), equalTo(3));
+    }
+
+    @Test
+    void maxSubarray2() {
+        assertThat(new Solution().maxSubarray(new int[] {3, 4, 5, 6}), equalTo(4));
     }
 }

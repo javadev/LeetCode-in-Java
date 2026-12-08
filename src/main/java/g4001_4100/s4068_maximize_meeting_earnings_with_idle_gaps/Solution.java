@@ -22,8 +22,11 @@ public class Solution {
             int hi = size;
             while (lo < hi) {
                 int mid = (lo + hi) >>> 1;
-                if (ends[mid] <= s) lo = mid + 1;
-                else hi = mid;
+                if (ends[mid] <= s) {
+                    lo = mid + 1;
+                } else {
+                    hi = mid;
+                }
             }
             long prev = s + best[lo - 1];
             if (prev > 0) {

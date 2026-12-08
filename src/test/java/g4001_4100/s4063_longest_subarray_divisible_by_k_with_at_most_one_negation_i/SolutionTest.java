@@ -7,7 +7,17 @@ import org.junit.jupiter.api.Test;
 
 class SolutionTest {
     @Test
-    void test() {
-        assertThat(new Solution().decode(""), equalTo(""));
+    void longestSubarray() {
+        assertThat(new Solution().longestSubarray(new int[] {4, 1, 2}, 3), equalTo(3));
+    }
+
+    @Test
+    void longestSubarray2() {
+        assertThat(new Solution().longestSubarray(new int[] {5, 3, 4}, 7), equalTo(2));
+    }
+
+    @Test
+    void longestSubarray3() {
+        assertThat(new Solution().longestSubarray(new int[] {2, 2, 5}, 6), equalTo(2));
     }
 }

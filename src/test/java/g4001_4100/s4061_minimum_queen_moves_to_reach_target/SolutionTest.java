@@ -7,7 +7,17 @@ import org.junit.jupiter.api.Test;
 
 class SolutionTest {
     @Test
-    void test() {
-        assertThat(new Solution().decode(""), equalTo(""));
+    void minQueenMoves() {
+        assertThat(new Solution().minQueenMoves(new int[] {8, 1}, new int[] {1, 8}), equalTo(1));
+    }
+
+    @Test
+    void minQueenMoves2() {
+        assertThat(new Solution().minQueenMoves(new int[] {4, 2}, new int[] {1, 3}), equalTo(2));
+    }
+
+    @Test
+    void minQueenMoves3() {
+        assertThat(new Solution().minQueenMoves(new int[] {1, 1}, new int[] {1, 1}), equalTo(0));
     }
 }

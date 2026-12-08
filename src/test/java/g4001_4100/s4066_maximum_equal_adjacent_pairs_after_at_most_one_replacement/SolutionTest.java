@@ -7,7 +7,17 @@ import org.junit.jupiter.api.Test;
 
 class SolutionTest {
     @Test
-    void test() {
-        assertThat(new Solution().decode(""), equalTo(""));
+    void maxEqualAdjacentPairs() {
+        assertThat(new Solution().maxEqualAdjacentPairs(new int[] {1, 2, 3, 2}), equalTo(2));
+    }
+
+    @Test
+    void maxEqualAdjacentPairs2() {
+        assertThat(new Solution().maxEqualAdjacentPairs(new int[] {1, 2, 1, 2, 1}), equalTo(4));
+    }
+
+    @Test
+    void maxEqualAdjacentPairs3() {
+        assertThat(new Solution().maxEqualAdjacentPairs(new int[] {1, 1, 1}), equalTo(2));
     }
 }

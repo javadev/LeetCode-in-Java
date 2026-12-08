@@ -7,7 +7,16 @@ import org.junit.jupiter.api.Test;
 
 class SolutionTest {
     @Test
-    void test() {
-        assertThat(new Solution().decode(""), equalTo(""));
+    void largestPower() {
+        assertThat(
+                new Solution().largestPower(new int[] {7, 5}),
+                equalTo(new int[] {0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 1, 2}));
+    }
+
+    @Test
+    void largestPower2() {
+        assertThat(
+                new Solution().largestPower(new int[] {3, 1, 7}),
+                equalTo(new int[] {0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 2, 3}));
     }
 }

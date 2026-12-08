@@ -7,7 +7,17 @@ import org.junit.jupiter.api.Test;
 
 class SolutionTest {
     @Test
-    void test() {
-        assertThat(new Solution().decode(""), equalTo(""));
+    void maxValue() {
+        assertThat(new Solution().maxValue(new int[] {1, 5, 2}), equalTo(6L));
+    }
+
+    @Test
+    void maxValue2() {
+        assertThat(new Solution().maxValue(new int[] {6, 4, 3}), equalTo(7L));
+    }
+
+    @Test
+    void maxValue3() {
+        assertThat(new Solution().maxValue(new int[] {9, 7}), equalTo(2L));
     }
 }

@@ -7,7 +7,17 @@ import org.junit.jupiter.api.Test;
 
 class SolutionTest {
     @Test
-    void test() {
-        assertThat(new Solution().decode(""), equalTo(""));
+    void minDays() {
+        assertThat(new Solution().minDays(2), equalTo(3));
+    }
+
+    @Test
+    void minDays2() {
+        assertThat(new Solution().minDays(9), equalTo(6));
+    }
+
+    @Test
+    void minDays3() {
+        assertThat(new Solution().minDays(12), equalTo(7));
     }
 }

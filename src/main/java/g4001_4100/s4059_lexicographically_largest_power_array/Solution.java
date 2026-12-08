@@ -6,7 +6,9 @@ package g4001_4100.s4059_lexicographically_largest_power_array;
 public class Solution {
     public int[] largestPower(int[] nums) {
         int m = 0;
-        for (int num : nums) m = Math.max(m, num & 32767);
+        for (int num : nums) {
+            m = Math.max(m, num & 32767);
+        }
         int[] counts = new int[m + 1];
         int[] output = new int[15];
         for (int num : nums) {

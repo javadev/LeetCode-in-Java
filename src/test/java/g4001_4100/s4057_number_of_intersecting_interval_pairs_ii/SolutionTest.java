@@ -7,7 +7,23 @@ import org.junit.jupiter.api.Test;
 
 class SolutionTest {
     @Test
-    void test() {
-        assertThat(new Solution().decode(""), equalTo(""));
+    void countIntersectingIntervals() {
+        assertThat(
+                new Solution().countIntersectingIntervals(new int[][] {{1, 2}, {2, 3}, {3, 4}}),
+                equalTo(2L));
+    }
+
+    @Test
+    void countIntersectingIntervals2() {
+        assertThat(
+                new Solution().countIntersectingIntervals(new int[][] {{1, 5}, {2, 4}, {3, 6}}),
+                equalTo(3L));
+    }
+
+    @Test
+    void countIntersectingIntervals3() {
+        assertThat(
+                new Solution().countIntersectingIntervals(new int[][] {{1, 2}, {3, 4}, {5, 6}}),
+                equalTo(0L));
     }
 }

@@ -7,7 +7,17 @@ import org.junit.jupiter.api.Test;
 
 class SolutionTest {
     @Test
-    void test() {
-        assertThat(new Solution().decode(""), equalTo(""));
+    void minOperations() {
+        assertThat(new Solution().minOperations(new int[] {10, 12, 14, 16}), equalTo(9L));
+    }
+
+    @Test
+    void minOperations2() {
+        assertThat(new Solution().minOperations(new int[] {9, 10, 11, 10}), equalTo(2L));
+    }
+
+    @Test
+    void minOperations3() {
+        assertThat(new Solution().minOperations(new int[] {125}), equalTo(2L));
     }
 }

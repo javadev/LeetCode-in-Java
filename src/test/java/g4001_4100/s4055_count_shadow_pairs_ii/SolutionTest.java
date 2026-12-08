@@ -7,7 +7,12 @@ import org.junit.jupiter.api.Test;
 
 class SolutionTest {
     @Test
-    void test() {
-        assertThat(new Solution().decode(""), equalTo(""));
+    void shadowPairs() {
+        assertThat(new Solution().shadowPairs(new int[] {3, 1, 4, 2, 5}), equalTo(5));
+    }
+
+    @Test
+    void shadowPairs2() {
+        assertThat(new Solution().shadowPairs(new int[] {6, 7, 8, 9}), equalTo(3));
     }
 }
