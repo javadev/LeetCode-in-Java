@@ -9,17 +9,13 @@ public class Solution {
         for (int num : nums) {
             m = Math.max(m, num & 32767);
         }
-
         int[] counts = new int[m + 1];
         int[] output = new int[15];
-
         for (int num : nums) {
             counts[num & 32767]++;
         }
-
         int i = m;
         int j = m;
-
         while (i > 0) {
             if (counts[i] != 0) {
                 if ((i & j) < i) {
@@ -35,7 +31,6 @@ public class Solution {
             }
             i--;
         }
-
         return output;
     }
 }
