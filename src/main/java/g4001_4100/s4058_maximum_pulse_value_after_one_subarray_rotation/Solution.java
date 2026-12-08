@@ -14,7 +14,7 @@ public class Solution {
         for (int p = 0; p <= 1; p++) {
             long cur = 0;
             for (int i = p; i < n - 1; i += 2) {
-                long d = nums[i + 1] - nums[i];
+                long d = (long) nums[i + 1] - nums[i];
                 if (p > 0) {
                     d = -d;
                 }

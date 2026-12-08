@@ -12,7 +12,7 @@ public class Solution {
     static {
         for (int len = 1; len <= 9; len++) {
             int hl = (len + 1) / 2;
-            int start = hl == 1 ? 1 : (int) Math.pow(10, hl - 1);
+            int start = hl == 1 ? 1 : (int) Math.pow(10, (double) hl - 1);
             int end = hl == 1 ? 9 : (int) Math.pow(10, hl) - 1;
             for (int h = start; h <= end; h++) {
                 int x = h;

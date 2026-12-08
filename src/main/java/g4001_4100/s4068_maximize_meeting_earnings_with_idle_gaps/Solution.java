@@ -4,10 +4,11 @@ package g4001_4100.s4068_maximize_meeting_earnings_with_idle_gaps;
 // #2026_12_08_Time_34_ms_(89.26%)_Space_213.62_MB_(44.63%)
 
 import java.util.Arrays;
+import java.util.Comparator;
 
 public class Solution {
     public long maxEarnings(int[][] meetings) {
-        Arrays.sort(meetings, (a, b) -> Integer.compare(a[1], b[1]));
+        Arrays.sort(meetings, Comparator.comparingInt(a -> a[1]));
         long[] ends = new long[meetings.length + 1];
         long[] best = new long[meetings.length + 1];
         ends[0] = -1;
