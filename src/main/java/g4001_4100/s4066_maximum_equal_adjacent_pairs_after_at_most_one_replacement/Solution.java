@@ -1,5 +1,8 @@
 package g4001_4100.s4066_maximum_equal_adjacent_pairs_after_at_most_one_replacement;
 
+// #Medium #Array #Hash_Table #Counting #Staff #Weekly_Contest_521
+// #2026_12_08_Time_109_ms_(98.45%)_Space_135.12_MB_(99.07%)
+
 import java.util.HashMap;
 import java.util.Map;
 
