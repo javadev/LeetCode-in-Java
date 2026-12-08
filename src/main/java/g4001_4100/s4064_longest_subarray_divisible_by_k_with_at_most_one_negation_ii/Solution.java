@@ -9,7 +9,8 @@ import java.util.stream.IntStream;
 public class Solution {
     public int longestSubarray(int[] nums, int k) {
         int n = nums.length;
-        int[] prefix = new int[n + 1], doubled = new int[n];
+        int[] prefix = new int[n + 1];
+        int[] doubled = new int[n];
         for (int i = 0; i < n; i++) {
             prefix[i + 1] = Math.floorMod(prefix[i] + nums[i], k);
             doubled[i] = Math.floorMod(2 * nums[i], k);

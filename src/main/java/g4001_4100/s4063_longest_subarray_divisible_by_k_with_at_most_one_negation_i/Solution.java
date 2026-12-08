@@ -7,7 +7,8 @@ import java.util.Arrays;
 
 public class Solution {
     public int longestSubarray(int[] nums, int k) {
-        int n = nums.length, best = 0;
+        int n = nums.length;
+        int best = 0;
         int[] seenAt = new int[k];
         Arrays.fill(seenAt, -1);
         for (int l = 0; l < n && n - l > best; l++) {

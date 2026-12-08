@@ -33,7 +33,8 @@ public class Solution {
                     largeTop--;
                 }
                 int blockerIdx = (largeTop > 0) ? lidx[largeTop - 1] : left - 1;
-                int low = 0, high = smallTop;
+                int low = 0;
+                int high = smallTop;
                 while (low < high) {
                     int mid = low + (high - low) / 2;
                     if (sidx[mid] <= blockerIdx) {
